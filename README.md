@@ -1,0 +1,2 @@
+# Digital-Learning-Platform-for-PKBM-Husnul-Khotimah
+Digital Learning Platform for PKBM Husnul Khotimah adalah sistem pembelajaran berbasis web yang dirancang untuk mendukung pendidikan nonformal. Platform ini menyediakan modul pembelajaran, kuis evaluasi, serta pengelolaan pengguna dan administrasi akademik secara terintegrasi guna meningkatkan efektivitas, aksesibilitas, dan kualitas pembelajaran.
