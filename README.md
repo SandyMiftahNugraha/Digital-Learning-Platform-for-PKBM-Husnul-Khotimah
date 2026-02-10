@@ -1,21 +1,40 @@
-<<<<<<< HEAD
-# proyek2_pab
+# Digital Learning Platform for PKBM Husnul Khotimah
 
-A new Flutter project.
+Aplikasi pembelajaran digital berbasis **Flutter** yang dikembangkan untuk mendukung kegiatan pendidikan nonformal di **PKBM Husnul Khotimah**.
 
-## Getting Started
+## 📌 Deskripsi Proyek
+Digital Learning Platform for PKBM Husnul Khotimah merupakan aplikasi pembelajaran yang menyediakan:
+- Modul pembelajaran digital
+- Evaluasi dan kuis
+- Manajemen pengguna (admin, tutor, peserta didik)
+- Akses pembelajaran yang fleksibel dan mudah digunakan
 
-This project is a starting point for a Flutter application.
+Aplikasi ini bertujuan untuk meningkatkan efektivitas, aksesibilitas, dan kualitas pembelajaran di lingkungan PKBM.
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Teknologi yang Digunakan
+- **Flutter** (Frontend)
+- **Dart**
+- REST API (Backend – jika terhubung)
+- Android & Web support
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🚀 Cara Menjalankan Project
+1. Pastikan Flutter sudah terinstall  
+   ```bash
+   flutter doctor
+2. Clone repository
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
-# Digital-Learning-Platform-for-PKBM-Husnul-Khotimah
-Digital Learning Platform for PKBM Husnul Khotimah adalah sistem pembelajaran berbasis web yang dirancang untuk mendukung pendidikan nonformal. Platform ini menyediakan modul pembelajaran, kuis evaluasi, serta pengelolaan pengguna dan administrasi akademik secara terintegrasi guna meningkatkan efektivitas, aksesibilitas, dan kualitas pembelajaran.
->>>>>>> 68684c03c34623dbf769323637a0c27552a42554
+git clone https://github.com/SandyMiftahNugraha/Digital-Learning-Platform-for-PKBM-Husnul-Khotimah.git
+
+3. Masuk ke folder project
+
+cd proyek2_pkbm
+
+4. Install dependency
+
+flutter pub get
+
+5. Jalankan aplikasi
+
+flutter run
+
+Pengembang: Sandy Miftah Nugraha (Proyek 2 – Semester 4)
